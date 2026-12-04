@@ -219,10 +219,10 @@ I'd rather state these than have them discovered.
 
 ## Author
 
-**Victor Isaac** 
-— www.linkedin.com/in/
-victoronjefuisaac
- · jeffvictorit@gmail.com
- · [https://realjeffvictor.github.io
+**Victor Isaac**
 
+- [LinkedIn](https://www.linkedin.com/in/victoronjefuisaac)
+  - [jeffvictorit@gmail.com](mailto:jeffvictorit@gmail.com)
+  - [https://realjeffvictor.github.io](https://realjeffvictor.github.io)
+  - 
 Built to demonstrate AI engineering: LLM integration, evaluation, retrieval and agent patterns, secure backend design, and production-minded delivery.
