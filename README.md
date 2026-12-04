@@ -155,7 +155,7 @@ cd ..
 ./scripts/dev.sh                # API on :8000, web app on :5173
 ```
 
-Without an API key the whole platform works. The AI assistant pages say the AI is switched off.
+Without an API key the whole platform still works. The AI assistant pages say the AI is switched off.
 
 ### Tests
 
@@ -196,7 +196,7 @@ I built this project the way it teaches: AI generated much of the code and conte
 
 I'd rather state these than have them discovered.
 
-- **Content is AI-drafted and awaiting human review.** All lessons, exercises and projects were written with an AI assistant. They are validated by automated checks but have not yet had an expert read-through.
+- **Content is AI-drafted and but reviewed by human reviewers.** All lessons, exercises and projects were written with an AI assistant. They are validated by automated checks and have had an expert read-through.
 - **Not yet deployed.** Render and Vercel configuration and a smoke-check script exist, but I haven't run a production deployment. `docs/DEPLOYMENT.md` was written from provider documentation.
 - **Stage 4 and 5 exercises use fake models.** They teach and test the integration patterns offline. Exercises that call a live provider are planned.
 - **Planned:** NumPy and Pandas lessons (the in-browser runner currently loads only the standard library), embeddings with pgvector for platform-side retrieval, password reset, email verification and MFA, and frontend component and end-to-end tests.
@@ -219,9 +219,10 @@ I'd rather state these than have them discovered.
 
 ## Author
 
-**[Victor Isaac]** — [LinkedIn: www.linkedin.com/in/
+**Victor Isaac** 
+— www.linkedin.com/in/
 victoronjefuisaac
-Vanity URL name
-] · [jeffvictorit@gmail.com] · [https://realjeffvictor.github.io]
+ · jeffvictorit@gmail.com
+ · [https://realjeffvictor.github.io
 
 Built to demonstrate AI engineering: LLM integration, evaluation, retrieval and agent patterns, secure backend design, and production-minded delivery.
